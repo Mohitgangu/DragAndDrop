@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="grandparent" class="container">
+      <div id="parent1" class="box">
+        <p id="child1" class="text">Hello</p>
+        <p id="child2" class="text">World</p>
+        <span id="child3">!</span>
+      </div>
+      <div id="parent2" class="box">
+        <ul id="list">
+          <li class="item active">One</li>
+          <li class="item">Two</li>
+          <li class="item active">Three</li>
+        </ul>
+      </div>
+    </div>
+
+
+    <script>
+        let p = document.getElementById("parent1")
+
+        console.log(p.children)
+        console.log(p.childNodes)
+
+    </script>
+  </body>
+</html>

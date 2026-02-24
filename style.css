@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav{
+    display: flex;
+    background-color: black;
+    justify-content: space-around;
+    color: red;
+}
+
+button{
+    height: 30px;
+    width: 80px;
+    margin: 10px;
+}
+.main-container{
+    display: flex;
+    justify-content: space-around;
+     #todo,#progress,#done{
+        border: 2px solid brown;
+        min-height: 400px;
+        width: 300px;
+        text-align: center;
+     }
+}
+
+#todo .card{
+    margin: 10px 50px;
+    width: 200px;
+    height: 20px;
+    border: 1px solid green;
+}
+
+.super-card{
+    background-color: bisque;
+    height: auto;
+    width: auto;
+    border: 3px solid green;
+}
